@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.json
+!sample_data/*.json
+*.npz
+*.parquet
+.DS_Store
+KILL
+night.log
